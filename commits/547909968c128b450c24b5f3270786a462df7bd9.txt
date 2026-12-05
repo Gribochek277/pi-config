@@ -1,0 +1,23 @@
+repository: serhii/pi-config
+commit: 547909968c128b450c24b5f3270786a462df7bd9
+date: 2026-12-05T05:14:18+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+feat(agent): retro/naming for the orchestrator, pi-speak, forma and plain-explanation skills
+- orchestrator: retro, retro-author, retro-embed, naming; prompts, config
+  schema, types, widget and their tests
+- extensions: pi-speak (TTS for the closing section), architecture-receiver
+- skills: forma, plain-explanation, speak-mode, d1-omni-decision-model
+- bin/forma-update: the two-binary updater AGENTS.md sends you to
+- templates and settings: forma/speak entries, shared pi-config helper
+- waybar-mods project map: llama-swap routers on both tracked hosts, the cold
+  state, the /upstream/<model>/ step and the gitignored secrets file
+- .gitignore: next-to-file *.bak* backups and crashes.json stay local
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
