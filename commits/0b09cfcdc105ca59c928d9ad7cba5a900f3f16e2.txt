@@ -1,0 +1,29 @@
+repository: serhii/pi-config
+commit: 0b09cfcdc105ca59c928d9ad7cba5a900f3f16e2
+date: 2026-12-11T00:57:09+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+feat(pi-speak): plainSpeech setting for symbol-free spoken text
+Jane (the voice consultant in waybar) needs speech that contains no emoji, no
+kaomoji and no markdown leftovers at all. The new `speak.plainSpeech` setting
+(default false) adds one pass to normalizeForSpeech after the usual markdown
+and unit handling: emoji and kaomoji are removed, every character outside
+letters, digits, whitespace and sentence punctuation (. , ! ? … : ; - — ( )
+« » " ') is cut, and the spacing that the removals leave is repaired — no
+doubled spaces, no empty brackets, no sentence made of punctuation only.
+
+With the setting off the output is byte-identical to before: the pass runs only
+when the flag is true and the existing tests are unchanged apart from the two
+new cases. /speak status prints the flag.
+
+Tracked here, not in the dotfiles repo: this extension lives in the ~/.pi
+(pi-config) repository, and the ticket that asked for the setting says to
+change it in place.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
