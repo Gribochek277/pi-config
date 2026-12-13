@@ -1,0 +1,27 @@
+repository: serhii/pi-config
+commit: 5693e35109ca890dfb7ef4b36b21724a639691f1
+date: 2026-12-13T11:59:21+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+feat(models): Hy4 на workstation и локальный Qwen4 35B Compact вместо Bonsai
+workstation (Dell :1337) отдаёт две новые модели — hy4-flash-sq-96 и
+hy4-flash-sq-64 (Tencent Hy4-Flash 220B-A12B, Strata, 256K, зрение, tools);
+обе добавлены в провайдер и в enabledModels.
+
+Локально bonsai 2.5 27B снят (веса удалены, провайдер убран), провайдер
+llamacpp-localhost (Qwen3.6) тоже. Вместо них порт 8080 занимает
+qwen4-localhost/qwen4-35b-a3b-compact: упаковка Strata q4-lite 23 ГБ,
+контекст 131072, text-only, thinking через reasoning_effort.
+
+Движок для Radeon 780M собран из исходников под gfx1103 (готовой сборки в
+фиде нет, hip-rx7900 падает на gfx1103 с illegal opcode). Замер: промпт
+130511 токенов принят, префилл 50 tok/s, декод 8.4 tok/s. Подробности и
+рецепт пересборки — ~/qwen4/README.md.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
