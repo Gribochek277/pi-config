@@ -1,0 +1,19 @@
+repository: serhii/pi-config
+commit: 1fc4ba10adc6c79eb953b8b975d819dfea3ee887
+date: 2026-12-14T02:59:55+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+screenshot: refresh vision badge on model change; workstation deepseek vision in template
+- templates/models.json: deepseek-v4.1-xq input gains "image" (router serves
+  vision: RTX 3090 encoder, verified by direct API call)
+- screenshot.ts: extract statusBadge(), handle model_select so the badge no
+  longer sticks to the model active at session start
+- screenshot.ts: point at pi-config render in the no-vision error message
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
