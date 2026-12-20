@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 07a493d8ebc6428bece949879071bf61dc661438
+date: 2026-12-20T14:41:22+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+task-runner: background jobs; orchestrator: async review, standards and retro
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
