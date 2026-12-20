@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: d068ac2e6635d26283ad68b99274ed8ee2eaefb4
+date: 2026-12-20T03:28:24+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+skill(grilling): ask each round through ask_user_question, chat fallback
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
