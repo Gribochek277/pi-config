@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: c1c9ada298fbc21140ec4fa6ac95501e61b54f91
+date: 2026-12-20T11:11:13+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+orchestrator: pass reviewer prompt on stdin to avoid argv size limit
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
