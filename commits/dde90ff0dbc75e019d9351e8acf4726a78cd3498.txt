@@ -1,0 +1,23 @@
+repository: serhii/pi-config
+commit: dde90ff0dbc75e019d9351e8acf4726a78cd3498
+date: 2026-12-20T04:36:16+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+feat(live-models): live model catalogs for nexus and workstation
+Register both llama-swap routers with refreshModels so every refresh
+(startup, /model, --list-models, -p) fetches /v1/models with a 3 s
+timeout (no cache; unreachable router is skipped silently). Metadata is
+generated from the model id: family profiles, provider thinking maps,
+maxTokens clamp(ctx/8,16k,48k), calibrated qwen3.8 nexus cost, pretty
+names, loaded/unloaded labels and /props probing for unknown loaded
+families. templates/models.json keeps only provider compat, enabledModels
+uses nexus/* and workstation/* wildcards, token-cost docs point at the
+new constants.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
