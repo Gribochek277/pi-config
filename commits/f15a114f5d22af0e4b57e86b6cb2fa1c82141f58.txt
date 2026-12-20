@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: f15a114f5d22af0e4b57e86b6cb2fa1c82141f58
+date: 2026-12-20T09:25:18+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+orchestrator: raise review diff limit for local reviewer context
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
