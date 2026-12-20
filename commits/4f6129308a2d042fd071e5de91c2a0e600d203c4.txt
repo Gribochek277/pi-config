@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 4f6129308a2d042fd071e5de91c2a0e600d203c4
+date: 2026-12-20T12:52:33+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+task-runner: rename from agent-tasks and add bash shell tasks; route orchestrator commands through it
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
