@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 7cddad20be6473b6c73a80ec3bf86354d77bae05
+date: 2026-12-20T06:38:10+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+orchestrator: keep extensions loaded so provider catalogs resolve models
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
