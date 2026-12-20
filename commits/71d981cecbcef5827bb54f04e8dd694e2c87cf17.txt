@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 71d981cecbcef5827bb54f04e8dd694e2c87cf17
+date: 2026-12-20T22:54:44+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+settings: update default provider/model and theme; add code2image-master skill
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
