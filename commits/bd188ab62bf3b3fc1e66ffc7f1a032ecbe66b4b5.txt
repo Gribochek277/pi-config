@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: bd188ab62bf3b3fc1e66ffc7f1a032ecbe66b4b5
+date: 2026-12-20T13:06:03+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+task-runner: animate running task status and widget
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
