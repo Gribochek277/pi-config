@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: abb3549498f804e0fa60b86c6edffd6b575fa9f9
+date: 2026-12-20T03:28:24+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+feat(checkpoint-compaction): compact workstation sessions through their own KV prefix
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
