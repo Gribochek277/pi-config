@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: aa30d1d481716dfd3efeaa0d62b090605aa1d06c
+date: 2026-12-21T17:16:46+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+skill(extract-taste): add ibelick extract-taste + refine-taste from github.com/ibelick/skills
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
