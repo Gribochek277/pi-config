@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 99c321052d71401ca2d4d50f8688bef813ee050d
+date: 2026-12-21T16:36:22+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+orchestrator: do not suggest skipping review tool calls in the reviewer prompt
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
