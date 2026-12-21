@@ -1,0 +1,14 @@
+repository: serhii/pi-config
+commit: 9e1033e2a3f598db3ed22da704b9b639b1c6112e
+date: 2026-12-21T16:30:35+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+orchestrator: include ticket and standards in the review prompt and limit the reviewer's file reads
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
